@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SchoolBot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Dialogflow Script -->
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      background: #f4f6f9;
+    }
+
+    h1 {
+      margin-top: 50px;
+      color: #2c3e50;
+    }
+
+    p {
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🎓 School Helpdesk</h1>
+  <p>Click the chat icon at the bottom right to start.</p>
+
+  <!-- Chatbot -->
+  <df-messenger
+    intent="WELCOME"
+    chat-title="SchoolBot"
+    agent-id="2e10526e-ed99-4aa3-8d0c-167440374497"
+    language-code="en">
+  </df-messenger>
+
+</body>
+</html>
